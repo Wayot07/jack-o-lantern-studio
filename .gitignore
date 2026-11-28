@@ -1,0 +1,6 @@
+# NOTE: the Kiro config directory at the repo root must NEVER be listed
+# here — the hackathon rules require it to be committed, and hiding it
+# via this file risks disqualification.
+node_modules/
+.DS_Store
+*.log
